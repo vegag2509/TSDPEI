@@ -1,0 +1,6 @@
+{
+    "fecha_consulta": "2026-09-28 11:10:46",
+    "pregunta_usuario": "cuales son las 5 ciudades con mayor ingreso? ",
+    "consulta_sql_generada": "SELECT City, SUM(Total_Price) AS Ingreso FROM order_delivery GROUP BY City ORDER BY Ingreso DESC LIMIT 5;",
+    "respuesta_ia": "Al analizar la tabla de datos obtenida, se puede ver que las 5 ciudades con mayor ingreso son:\n\n1. Zagazig $2,353,929.10\n2. Assiut $2,358,210.99\n3. Tanta $2,384,797.81\n4. Alexandria $2,348,772.19\n5. Cairo $2,337,574.60\n\nLa ciudad de Tanta tiene el ingreso más alto, con un valor de $2,384,797.81. Es importante destacar que las diferencias entre los ingresos de las diferentes ciudades no son significativas, lo que sugiere que las economías de estas ciudades pueden estar relativamente estables."
+}

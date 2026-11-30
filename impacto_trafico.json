@@ -1,0 +1,20 @@
+[
+    {
+        "traffic_level":"High",
+        "total_pedidos":17771,
+        "distancia_media_km":2.1622589442,
+        "duracion_media_min":37.4040290361
+    },
+    {
+        "traffic_level":"Low",
+        "total_pedidos":28013,
+        "distancia_media_km":2.1685085673,
+        "duracion_media_min":37.6226751865
+    },
+    {
+        "traffic_level":"Medium",
+        "total_pedidos":15271,
+        "distancia_media_km":2.1682874177,
+        "duracion_media_min":37.4311439984
+    }
+]
