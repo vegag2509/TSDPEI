@@ -1,0 +1,25 @@
+{
+  "harness": "TSDPEI-AgentHarness v1.0",
+  "model": "llama3.1:8b",
+  "iteracion": 6,
+  "pregunta": "¿Qué rango de días desde la última compra (0-7 días, 8-30 días, 31-60 días, 61-120 días o 120+ días) presenta la mayor tasa de abandono (churn)?",
+  "pasos": [
+    {
+      "paso": 1,
+      "tipo": "tool_call",
+      "herramienta": "buscar_rag",
+      "argumentos": {
+        "consulta": "Qué rango de días desde la última compra (0-7 días, 8-30 días, 31-60 días, 61-120 días o 120+ días) presenta la mayor tasa de abandono (churn)?",
+        "top_k": "2"
+      },
+      "observacion": "[D04_C01 | Días de Inactividad y Abandono | sim=0.8011]\nAnálisis de punto de no retorno según días de inactividad desde la última compra (Days_Since_Last_Purchase):\n- Inactividad de 120+ días: 431 clientes, tasa de abandono (churn) = 53.36%, LTV promedio = $1,476.65.\n- Inactividad de 61-120 días: 2,508 clientes, tasa de abandono (churn) = 38.24%, LTV promedio = $1,521.40.\n- Inactividad de 31-60 días: 5,311 clientes, tasa de abandono (churn) = 29.34%, LTV promedio = $1,489.50.\n- Inactividad de 8-30 días: 9,698 clientes, tasa de abandono (churn) = 25.61%, LTV promedio = $1,501.19.\n- Inactividad de 0-7 días: 4,988 clientes, tasa de abandono (churn) = 20.99%, LTV promedio = $1,501.65.\n\n[D03_C01 | Umbral de Llamadas a Soporte | sim=0.7962]\nAnálisis de abandono (churn) por volumen de llamadas a servicio al cliente (Customer_Service_Calls):\n- 13+ llamadas: 228 clientes, tasa de abandono (churn)"
+    },
+    {
+      "paso": 2,
+      "tipo": "respuesta_final",
+      "contenido": "Respuesta: 120+ días (>120)."
+    }
+  ],
+  "duracion_seg": 22.47,
+  "respuesta_final": "Respuesta: 120+ días (>120)."
+}

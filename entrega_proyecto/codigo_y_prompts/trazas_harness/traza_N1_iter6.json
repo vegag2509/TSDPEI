@@ -1,0 +1,15 @@
+{
+  "harness": "TSDPEI-AgentHarness v1.0",
+  "model": "llama3.1:8b",
+  "iteracion": 6,
+  "pregunta": "¿Qué rango de edad (18-25 años, 26-35 años, 36-45 años, 46-55 años, 56-65 años o 66+ años) presenta la mayor tasa de abandono (churn) en la plataforma?",
+  "pasos": [
+    {
+      "paso": 1,
+      "tipo": "respuesta_final",
+      "contenido": "{\"type\": \"function\", \"name\": \"buscar_rag\", \"parameters\": {\"consulta\": \"Pregunta: \\u00daQue rango de edad (18-25 a\\u00f1os, 26-35 a\\u00f1os, 36-45 a\\u00f1os, 46-55 a\\u00f1os, 56-65 a\\u00f1os o 66+ a\\u00f1os) presenta la mayor tasa de abandono (churn) en la plataforma?\", \"top_k\": \""
+    }
+  ],
+  "duracion_seg": 20.52,
+  "respuesta_final": "{\"type\": \"function\", \"name\": \"buscar_rag\", \"parameters\": {\"consulta\": \"Pregunta: \\u00daQue rango de edad (18-25 a\\u00f1os, 26-35 a\\u00f1os, 36-45 a\\u00f1os, 46-55 a\\u00f1os, 56-65 a\\u00f1os o 66+ a\\u00f1os) presenta la mayor tasa de abandono (churn) en la plataforma?\", \"top_k\": \""
+}
